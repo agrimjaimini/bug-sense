@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: bugsense-config
+  namespace: bugsense
+data:
+  KAFKA_BROKERS: "kafka:9092"
+  KAFKA_CLIENT_ID: "bugsense-backend"
+  KAFKA_CONSUMER_GROUP: "bugsense-consumers"
+  LOG_LEVEL: "info"
+  NODE_ENV: "production"

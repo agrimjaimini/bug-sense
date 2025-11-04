@@ -1,0 +1,63 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.Python
+venv/
+env/
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+*.egg-info/
+
+# Models and data
+ml/models/*.onnx
+ml/models/*.pth
+ml/models/*.txt
+ml/models/*.pkl
+ml/data/*
+!ml/models/.gitkeep
+!ml/data/.gitkeep
+
+# Environment
+.env
+.env.local
+.env.*.local
+.python-version
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local tooling
+.claude/
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Terraform
+infra/terraform/.terraform/
+infra/terraform/*.tfstate
+infra/terraform/*.tfstate.backup
+infra/terraform/.terraform.lock.hcl
+
+# Docker
+.dockerignore
+
+# Testing
+coverage/
+.pytest_cache/
+
+# Production
+key.json
+secrets/
